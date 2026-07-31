@@ -1,0 +1,92 @@
+# Build
+target/
+build/
+out/
+*.jar
+*.war
+*.ear
+*.class
+hs_err_pid*
+replay_pid*
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code / Cursor
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+.cache/
+
+# Local / secrets
+*.env
+.env.*
+local.properties
+credentials.*
+secrets.*
+
+# Paper / Spigot local server (if run from repo)
+/plugins/
+/logs/
+/world*/
+/libraries/
+eula.txt
+server.properties
+spigot.yml
+bukkit.yml
+paper.yml
+config/paper-global.yml
+config/paper-world-defaults.yml
+ops.json
+whitelist.json
+banned-*.json
+usercache.json
+version_history.json

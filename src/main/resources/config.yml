@@ -1,0 +1,16 @@
+# BaoKuGUI 配置文件
+
+# 点击冷却时间 (毫秒)
+click-cooldown-ms: 500
+
+# 是否需要钥匙才能开启
+require-key: true
+
+# 消息配置
+messages:
+  no-trial-key: "§c你没有 Trial Key！"
+  no-ominous-key: "§c你没有 Ominous Trial Key！"
+  loot-claimed: "§6已领取宝库奖励！"
+  loot-auto-delivered: "§6宝库奖励已自动发放至背包！"
+  player-only: "§c只有玩家可以使用此命令！"
+  usage: "§e用法: /baoku open | /baoku reload"

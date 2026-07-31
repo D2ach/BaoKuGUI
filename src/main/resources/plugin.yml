@@ -1,0 +1,24 @@
+name: BaoKuGUI
+version: '${version}'
+
+main: top.morndream.baoKuGUI.BaoKuGUI
+api-version: '26.2'
+folia-supported: true
+load: STARTUP
+
+authors: [ Morndream Server ]
+website: morndream.top
+
+commands:
+  baoku:
+    description: 打开宝库GUI
+    usage: /baoku open
+    permission: baoku.use
+
+permissions:
+  baoku.use:
+    description: 允许使用宝库
+    default: true
+  baoku.reload:
+    description: 允许重载配置
+    default: op
